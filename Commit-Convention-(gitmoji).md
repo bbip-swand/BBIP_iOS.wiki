@@ -10,3 +10,5 @@
 🐛 (bug) | bug | Fix some bug.
 ♻️ (recycle) | refactor | Refactoring some code.
 🧪 (test_tube) | test | Add or modify test code.
+
+참고 : [gitmoji](https://gitmoji.dev/), [gitmoji-cli](https://github.com/carloscuesta/gitmoji-cli)
